@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">LanguageBooster</string>
+    <string name="textHeader">Language Booster</string>
+    <string name="keyword_meaning">keyword:meaning</string>
+    <string name="star">star</string>
+    <string name="add_new_word">Add New Word</string>
+    <string name="keyword">keyword</string>
+    <string name="meaning">meaning</string>
+    <string name="add">ADD</string>
+</resources>
